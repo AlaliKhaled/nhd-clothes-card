@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>NHD — إن اتش دي</title>
+<title>NHD — إن إتش دي</title>
 <meta name="description" content="بطاقة NHD الرقمية — تواصل، موقعنا، ومتابعتنا على السوشال ميديا." />
 <meta name="theme-color" content="#0a0a0b" />
 
-<meta property="og:title" content="NHD — إن اتش دي" />
+<meta property="og:title" content="NHD — إن إتش دي" />
 <meta property="og:description" content="بطاقة التواصل الرقمية لـ NHD" />
 <meta property="og:image" content="logo.png" />
 <meta property="og:type" content="website" />
@@ -15,7 +15,7 @@
 <link rel="icon" href="logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,600;0,700;0,800;0,900;1,500&family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
 <style>
   :root {
@@ -35,7 +35,7 @@
   html, body { min-height: 100%; }
 
   body {
-    font-family: 'Tajawal', system-ui, sans-serif;
+    font-family: 'Cairo', system-ui, sans-serif;
     background:
       radial-gradient(1100px 520px at 50% -8%, rgba(205,168,90,0.14) 0%, transparent 58%),
       linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
@@ -81,24 +81,28 @@
   .logo-ring img { width: 100%; height: 100%; border-radius: 50%; display: block; object-fit: cover; }
 
   .brand h1 {
-    font-family: 'Playfair Display', serif;
-    font-weight: 900;
-    font-size: 46px;
-    letter-spacing: 8px;
-    padding-right: 8px;
+    font-family: 'Bodoni Moda', serif;
+    font-weight: 800;
+    font-size: 50px;
+    letter-spacing: 10px;
+    padding-right: 10px;
     color: var(--cream);
     line-height: 1;
-    text-shadow: 0 2px 20px rgba(205,168,90,0.25);
+    text-shadow: 0 2px 22px rgba(205,168,90,0.28);
   }
-  .brand .ar { margin-top: 10px; font-size: 17px; font-weight: 700; letter-spacing: 3px; color: var(--muted); }
+  .brand .ar {
+    margin-top: 8px; font-size: 18px; font-weight: 600; letter-spacing: 0;
+    color: var(--muted);
+  }
   .brand .tag {
-    margin-top: 16px; display: inline-block;
-    font-size: 11px; font-weight: 800; letter-spacing: 4px; text-transform: uppercase;
+    margin-top: 16px; display: inline-flex; align-items: center; gap: 8px;
+    font-size: 11.5px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase;
     color: #1a1407;
     background: linear-gradient(180deg, var(--gold-lite), var(--gold));
     padding: 7px 18px; border-radius: 100px;
     box-shadow: 0 8px 22px -10px rgba(205,168,90,0.6);
   }
+  .brand .tag .ar-ml { letter-spacing: 0; font-weight: 800; font-size: 13px; }
 
   /* ---- Actions ---- */
   .actions { display: flex; flex-direction: column; gap: 11px; }
@@ -111,7 +115,7 @@
     border: 1px solid var(--stroke-soft);
     background: linear-gradient(180deg, rgba(255,255,255,0.045), rgba(255,255,255,0.015));
     color: var(--cream);
-    font-family: 'Tajawal', sans-serif;
+    font-family: 'Cairo', sans-serif;
     font-size: 16px; font-weight: 700;
     text-decoration: none; cursor: pointer;
     transition: transform .18s ease, border-color .25s ease, background .25s ease;
@@ -153,7 +157,7 @@
   .divider {
     display: flex; align-items: center; gap: 14px;
     margin: 26px 2px 16px;
-    color: var(--gold); font-size: 16px; font-weight: 800; letter-spacing: 2px;
+    color: var(--gold); font-size: 17px; font-weight: 700; letter-spacing: 0;
   }
   .divider::before, .divider::after {
     content: ""; flex: 1; height: 1px;
@@ -168,7 +172,7 @@
     padding: 9px 18px; border-radius: 100px;
     border: 1px solid var(--stroke-soft);
     background: rgba(205,168,90,0.05);
-    font-size: 12px; font-weight: 700; letter-spacing: 1px;
+    font-size: 12px; font-weight: 600; letter-spacing: 0;
     color: var(--gold); text-decoration: none;
     transition: border-color .25s ease, background .25s ease;
   }
@@ -180,10 +184,10 @@
 <body>
   <main class="card">
     <div class="brand">
-      <div class="logo-ring"><img src="logo.png" alt="NHD إن اتش دي" width="400" height="400" /></div>
+      <div class="logo-ring"><img src="logo.png" alt="NHD إن إتش دي" width="400" height="400" /></div>
       <h1>NHD</h1>
-      <div class="ar">إن اتش دي</div>
-      <span class="tag">Clothing · ملابس</span>
+      <div class="ar">إن إتش دي</div>
+      <span class="tag"><span class="ar-ml">ملابس</span> · Clothing</span>
     </div>
 
     <div class="actions">
@@ -216,7 +220,12 @@
         <span class="label">اتصال<small>+966 53 247 2337</small></span>
       </a>
 
-      <div class="divider">تابعنا & زورونا</div>
+      <div class="divider">تابعنا وزورونا</div>
+
+      <a class="btn maps" href="https://maps.app.goo.gl/yYF8avj8ySFBjx5E9" target="_blank" rel="noopener">
+        <span class="ico"><img src="icons/maps.png" alt="Google Maps" width="220" height="220" /></span>
+        <span class="label">موقعنا على الخريطة<small>الغدير، الرياض</small></span>
+      </a>
 
       <a class="btn snap" href="https://snapchat.com/t/sKKuH5yx" target="_blank" rel="noopener">
         <span class="ico"><img src="icons/snapchat.png" alt="Snapchat" width="220" height="220" /></span>
@@ -227,11 +236,6 @@
         <span class="ico"><img src="icons/tiktok.png" alt="TikTok" width="220" height="220" /></span>
         <span class="label">تيك توك<small>@nhd_clothes</small></span>
       </a>
-
-      <a class="btn maps" href="https://maps.app.goo.gl/yYF8avj8ySFBjx5E9" target="_blank" rel="noopener">
-        <span class="ico"><img src="icons/maps.png" alt="Google Maps" width="220" height="220" /></span>
-        <span class="label">موقعنا على الخريطة<small>الغدير، الرياض</small></span>
-      </a>
     </div>
 
     <footer>
@@ -239,7 +243,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9c3-3.5 6-3.5 7 0s4 3.5 7 0"/><path d="M5 15c3-3.5 6-3.5 7 0s4 3.5 7 0"/></svg>
         <span>بطاقة NFC — تطوير <b>NFC Connect</b></span>
       </a>
-      <div class="copy">© <span id="yr"></span> NHD — إن اتش دي</div>
+      <div class="copy">© <span id="yr"></span> NHD — إن إتش دي</div>
     </footer>
   </main>
 
@@ -250,7 +254,7 @@
     'BEGIN:VCARD',
     'VERSION:3.0',
     'N:;NHD;;;',
-    'FN:NHD إن اتش دي',
+    'FN:NHD إن إتش دي',
     'ORG:NHD Clothes',
     'TEL;TYPE=CELL,VOICE:+966556959315',
     'TEL;TYPE=CELL,VOICE:+966532472337',
